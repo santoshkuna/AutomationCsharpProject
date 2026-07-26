@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MB.Co.UIRegressionTestSuite", "MB.Co.UIRegressionTestSuite\MB.Co.UIRegressionTestSuite.csproj", "{54693398-6BAA-420C-92E9-E4B38433AB16}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MB.Co.UIRegressionTestUtilities", "MB.Co.UIRegressionTestUtilities\MB.Co.UIRegressionTestUtilities.csproj", "{197482F5-6298-4213-9FB6-1072DB242444}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{54693398-6BAA-420C-92E9-E4B38433AB16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54693398-6BAA-420C-92E9-E4B38433AB16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54693398-6BAA-420C-92E9-E4B38433AB16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54693398-6BAA-420C-92E9-E4B38433AB16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{197482F5-6298-4213-9FB6-1072DB242444}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{197482F5-6298-4213-9FB6-1072DB242444}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{197482F5-6298-4213-9FB6-1072DB242444}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{197482F5-6298-4213-9FB6-1072DB242444}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

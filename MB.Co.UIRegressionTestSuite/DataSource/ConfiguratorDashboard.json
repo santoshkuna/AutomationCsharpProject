@@ -1,0 +1,186 @@
+{
+    "pagination": [
+        {
+            "id": "s1",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Vehicle Configurator", //control table name to get url
+            "resource": "VC", //azure ad section
+            "tab": "Vehicle Configurator" // tab menu in page
+        },
+        {
+            "id": "s2",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Distribution Calculator",
+            "resource": "VC",
+            "tab": "Distribution Calculator"
+        },
+        {
+            "id": "s3",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Orders Considered",
+            "resource": "VC",
+            "tab": "Orders Considered"
+        },
+        {
+            "id": "s4",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Configurations Suggestions",
+            "resource": "VC",
+            "tab": ""
+        }
+    ],
+    "rowsperpage": [
+        {
+            "id": "s1",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Vehicle Configurator",
+            "resource": "VC",
+            "tab": "Vehicle Configurator"
+        },
+        {
+            "id": "s2",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Distribution Calculator",
+            "resource": "VC",
+            "tab": "Distribution Calculator"
+        },
+        {
+            "id": "s3",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Orders Considered",
+            "resource": "VC",
+            "tab": "Orders Considered"
+        },
+        {
+            "id": "s4",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Distribution Calculator",
+            "resource": "VC",
+            "tab": "Configurations Suggestions"
+        }
+    ],
+    "settings": [
+        {
+            "id": "s1",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Vehicle Configurator Dashboard",
+            "resource": "VC",
+            "tab": "Vehicle Configurator Dashboard"
+        },
+        {
+            "id": "s2",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Distribution Calculator",
+            "resource": "VC",
+            "tab": "Distribution Calculator"
+        },
+        {
+            "id": "s3",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Orders Considered",
+            "resource": "VC",
+            "tab": "Orders Considered"
+        },
+        {
+            "id": "s4",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Configurations Suggestions",
+            "resource": "VC",
+            "tab": "Configurations Suggestions"
+        }
+    ],
+    "filters": [
+        {
+            "id": "s1",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard"
+        }
+    ],
+    "vcRunDetails": [
+        {
+            "id": "569",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Configurations Suggestions",
+            "typeclass": "C118"
+        },
+        {
+            "id": "569",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Orders Considered",
+            "typeclass": "C118"
+        },
+        {
+            "id": "557",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Configurations Suggestions",
+            "typeclass": "C118"
+        },
+        {
+            "id": "557",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Orders Considered",
+            "typeclass": "C118"
+        },
+        {
+            "id": "1920",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Configurations Suggestions",
+            "typeclass": "F447 - eVito Tourer"
+        },
+        {
+            "id": "1920",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Orders Considered",
+            "typeclass": "F447 - eVito Tourer"
+        }
+    ],
+    "DCRunDetails": [
+        {
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Configurations Suggestions"
+        },
+        {
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "tab": "Stock Standards"
+        }
+    ],
+    "OrdersConsideredModals": [
+
+        {
+            "id": "s1",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Orders Considered",
+            "resource": "VC",
+            "tab": "Orders Considered"
+        },
+        {
+            "id": "s2",
+            "menu": "Planning and Forecasting",
+            "link": "Configurator Dashboard",
+            "controltable": "Vehicle Configurator Dashboard",
+            "resource": "VC",
+            "tab": "Configurations Suggestions"
+        }
+    ]
+}

@@ -1,0 +1,194 @@
+[
+    {
+        "productstream": "PC",
+        "market": [ "569", "557" ],
+        "services": [
+            {
+                "name": "vm",
+                "serviceName": "VM",
+                "displayName": "Vehicle Masterdata",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "CCS",
+                        "displayName": "Masterdata and Pricing"
+                    }
+                ]
+            },
+            //{
+            //  "name": "order-processor",
+            //  "serviceName": "OrderUpdate",
+            //  "displayName": "Orders",
+            //  "endpoint": "ingestion-status/orders",
+            //  "sources": [
+            //    {
+            //      "name": "Orders-Stock",
+            //      "displayName": "Stock"
+            //    },
+            //    {
+            //      "name": "Orders-Historic",
+            //      "displayName": "Historic"
+            //    }
+            //  ]
+            //},
+            {
+                "name": "planned-volume",
+                "serviceName": "PV",
+                "displayName": "Planned Volume",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "PlannedVolume-Contingent",
+                        "displayName": "Contingent"
+                    }
+                ]
+            },
+            {
+                "name": "margin",
+                "serviceName": "Margin",
+                "displayName": "Margin",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "Margin-Colt",
+                        "displayName": "Colt"
+                    }
+                ]
+            },
+            {
+                "name": "production-capacity",
+                "serviceName": "PC",
+                "displayName": "Production Capacity",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "ProductionCapacity-Mpps",
+                        "displayName": "MPPS"
+                    }
+                ]
+            },
+            {
+                "name": "order-processor",
+                "serviceName": "OrderIdentifier",
+                "displayName": "Capacity Check",
+                "endpoint": "ingestion-status/order-identifier",
+                "sources": [
+                    {
+                        "name": "CapacityCheck-PbkBacktracking",
+                        "displayName": "Backtracking"
+                    },
+                    {
+                        "name": "CapacityCheck-PbkBKResult",
+                        "displayName": "B-K-Result"
+                    },
+                    {
+                        "name": "CapacityCheck-PbkCodeHash",
+                        "displayName": "Code-Hash"
+                    },
+                    {
+                        "name": "CapacityCheck-PbkRunInfo",
+                        "displayName": "Run-Info"
+                    },
+                    {
+                        "name": "CapacityCheck-PbkPartDemand",
+                        "displayName": "Part-Demand"
+                    },
+                    {
+                        "name": "CapacityCheck-PbkPiPfMap",
+                        "displayName": "Pi-Pf-Map"
+                    },
+                    {
+                        "name": "CapacityCheck-PbkSupplierInfo",
+                        "displayName": "Supplier Info"
+                    },
+                    {
+                        "name": "CapacityCheck-PbkPartShortages",
+                        "displayName": "Part-Shortage"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "productstream": "Vans",
+        "market": [ "1920" ],
+        "services": [
+            {
+                "name": "vm",
+                "serviceName": "VM",
+                "displayName": "Vehicle Masterdata",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "CCS",
+                        "displayName": "Masterdata and Pricing"
+                    }
+                ]
+            },
+            //{
+            //  "name": "order-processor",
+            //  "serviceName": "OrderUpdate",
+            //  "displayName": "Orders",
+            //  "endpoint": "ingestion-status/orders",
+            //  "sources": [
+            //    {
+            //      "name": "Orders-Stock",
+            //      "displayName": "Stock"
+            //    },
+            //    {
+            //      "name": "Orders-Historic",
+            //      "displayName": "Historic"
+            //    }
+            //  ]
+            //},
+            {
+                "name": "planned-volume",
+                "serviceName": "PV",
+                "displayName": "Planned Volume",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "PlannedVolume-KufriPD",
+                        "displayName": "KufriPD"
+                    }
+                ]
+            },
+            {
+                "name": "margin",
+                "serviceName": "Margin",
+                "displayName": "Margin",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "Margin-VIKTOR-U",
+                        "displayName": "VIKTOR-U"
+                    }
+                ]
+            },
+            {
+                "name": "production-capacity",
+                "serviceName": "PC",
+                "displayName": "Production Capacity",
+                "endpoint": "ingestion-status",
+                "sources": [
+                    {
+                        "name": "ProductionCapacity-ProgramPlan",
+                        "displayName": "Program Planning"
+                    }
+                ]
+            },
+            {
+                "name": "order-processor",
+                "serviceName": "OrderIdentifier",
+                "displayName": "Capacity Check",
+                "endpoint": "ingestion-status/order-identifier",
+                "sources": [
+                    {
+                        "name": "SMB",
+                        "displayName": "SMB"
+                    }
+                ]
+            }
+        ]
+    }
+]

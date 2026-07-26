@@ -1,0 +1,101 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+<PropertyGroup>
+<TargetFramework>net8.0</TargetFramework>
+<ImplicitUsings>enable</ImplicitUsings>
+<Nullable>enable</Nullable>
+
+<IsPackable>false</IsPackable>
+<IsTestProject>true</IsTestProject>
+<UserSecretsId>5b5bd672-68a8-49c2-b1e4-90b2151cba46</UserSecretsId>
+
+<PublishChromeDriver>true</PublishChromeDriver>
+</PropertyGroup>
+
+<ItemGroup>
+  <Compile Remove="DataSource\Prod\**" />
+  <Compile Remove="ScreenShots\**" />
+  <Compile Remove="TestExecutionFixture.UploadFiles\**" />
+  <EmbeddedResource Remove="DataSource\Prod\**" />
+  <EmbeddedResource Remove="ScreenShots\**" />
+  <EmbeddedResource Remove="TestExecutionFixture.UploadFiles\**" />
+  <None Remove="DataSource\Prod\**" />
+  <None Remove="ScreenShots\**" />
+  <None Remove="TestExecutionFixture.UploadFiles\**" />
+</ItemGroup>
+
+<ItemGroup>
+<None Remove="appsettings.Development.json" />
+<None Remove="appsettings.json" />
+<None Remove="DataSource\ConfiguratorDashboard.json" />
+<None Remove="DataSource\DynamicData.json" />
+</ItemGroup>
+
+<ItemGroup>
+<Content Include="appsettings.Development.json">
+  <DependentUpon>appsettings.json</DependentUpon>
+  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+<Content Include="appsettings.Integration.json">
+<DependentUpon>appsettings.json</DependentUpon>
+<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+<Content Include="appsettings.Test.json">
+<DependentUpon>appsettings.json</DependentUpon>
+<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+<Content Include="appsettings.json">
+  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+<Content Include="DataSource\ConfiguratorDashboard.json">
+<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+<Content Include="DataSource\DynamicData.json">
+<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+<Content Include="DataSource\ControlTablePagination.json">
+<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+</Content>
+</ItemGroup>
+
+<ItemGroup>
+<PackageReference Include="DocumentFormat.OpenXml" Version="3.0.2" />
+<PackageReference Include="DotNetSeleniumExtras.WaitHelpers" Version="3.11.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration" Version="8.0.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="6.0.1" />
+<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.6.0" />
+<PackageReference Include="Microsoft.TestPlatform.TestHost" Version="17.6.0" />
+<PackageReference Include="Selenium.Support" Version="4.18.1" />
+<PackageReference Include="Selenium.WebDriver" Version="4.23.0" />
+<PackageReference Include="Selenium.WebDriver.ChromeDriver" Version="140.0.7339.20700" />
+<PackageReference Include="Selenium.WebDriver.IEDriver" Version="4.14.0" />
+<PackageReference Include="xunit" Version="2.7.1" />
+<PackageReference Include="xunit.runner.visualstudio" Version="2.5.7">
+<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+<PrivateAssets>all</PrivateAssets>
+</PackageReference>
+<PackageReference Include="coverlet.collector" Version="6.0.0">
+<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+<PrivateAssets>all</PrivateAssets>
+</PackageReference>
+</ItemGroup>
+
+<ItemGroup>
+<None Update="test.runsettings.json">
+<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</None>
+</ItemGroup>
+<ItemGroup>
+<Content Include="xunit.runner.json" CopyToOutputDirectory="PreserveNewest" />
+</ItemGroup>
+
+<ItemGroup>
+<ProjectReference Include="..\MB.Co.UIRegressionTestUtilities\MB.Co.UIRegressionTestUtilities.csproj" />
+</ItemGroup>
+
+<ItemGroup>
+  <Folder Include="DownloadedFiles\" />
+  <Folder Include="Models\APIModels\" />
+</ItemGroup>
+</Project>
